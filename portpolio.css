@@ -1,0 +1,43 @@
+body{
+    background-color: aquamarine;
+}
+.navbar{
+    border: 1px solid red;
+    height: 40px;
+    width:600px;
+    padding:5px;
+}
+.Home{
+    border: 1px solid brown;
+    height:300px;
+    width:200px;
+}
+.About{
+    border: 1px solid brown;
+    height:300px;
+    width:200px;
+}
+.Contact{
+    border: 1px solid brown;
+    height:300px;
+    width:200px;
+
+}
+.input{
+    margin-left:425px;
+}
+.main-block{
+    border: 1px solid blue;
+    height: 600px;
+    width:800px;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    flex-direction: row;
+
+
+}
+.footer{
+    border: 3px solid blue;
+    margin-top: 20px;
+}
