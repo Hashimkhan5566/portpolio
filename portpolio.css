@@ -34,10 +34,23 @@ body{
     justify-content:space-around;
     align-items: center;
     flex-direction: row;
+    animation-name: animated;
+    animation-timing-function: ease-in-out;
+    animation-duration: 3s;
+    animation-delay: 1s;
+   
 
 
 }
 .footer{
     border: 3px solid blue;
     margin-top: 20px;
+}
+@keyframes animated {
+    from{
+        transform: rotateX(90deg);
+    }
+    to{
+        transform: rotateY(120deg);
+    }
 }
