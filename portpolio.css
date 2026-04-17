@@ -6,6 +6,10 @@ body{
     height: 40px;
     width:600px;
     padding:5px;
+    animation-name: top-bottom;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 2s;
 }
 .Home{
     border: 1px solid brown;
@@ -53,4 +57,13 @@ body{
     to{
         transform: rotateY(120deg);
     }
+}
+@keyframes top-bottom {
+    from{
+        transform: translateY(-100%);
+    }
+    to{
+        transform:translateY(0%);
+    }
+    
 }
